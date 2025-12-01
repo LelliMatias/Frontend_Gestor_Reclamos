@@ -1,0 +1,8 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Opcional: Ajuste para fondo oscuro/claro por defecto */
+body {
+  @apply min-h-screen bg-background text-foreground;
+}
